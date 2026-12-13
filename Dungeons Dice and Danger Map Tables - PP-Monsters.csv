@@ -1,0 +1,8 @@
+id,name,hp,boss,black_numbers,white_numbers,reward_first_gems,reward_subsequent_gems,death_penalty_life
+MONSTER-68,"Sphinx, Purveyor of Treats",5,FALSE,5,10,3,1,0
+MONSTER-69,"Ankh, Master of Naps",5,FALSE,"2,5,9",,3,1,0
+MONSTER-70,Sandy's Gut,4,FALSE,6,,2,1,0
+MONSTER-71,Sandy's Spine-y,4,FALSE,8,,2,1,0
+MONSTER-72,Sandy's Tail,4,FALSE,5,,2,1,0
+MONSTER-73,"Horus, Lord of Zoomies",5,FALSE,9,4,3,1,0
+MONSTER-74,Sandy,21,TRUE,"3,11","4,10",9,0,2

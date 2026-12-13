@@ -1,0 +1,8 @@
+id,name,hp,boss,black_numbers,white_numbers,reward_first_gems,reward_subsequent_gems,death_penalty_life
+MONSTER-1,Forlorn Phantom,4,FALSE,"3,9",,3,1,0
+MONSTER-2,Necro Mancer,4,FALSE,,"3,6",2,1,1
+MONSTER-3,Sickly Spector,4,FALSE,"4,8",,3,1,0
+MONSTER-4,Pastry Mancer,5,FALSE,,"2,7",2,1,1
+MONSTER-5,Ghastly Warden of Doom,5,FALSE,,"5,6,7",3,1,0
+MONSTER-6,Sir Phish the Rank,4,FALSE,"4,9",,3,1,0
+MONSTER-7,Derek the Observer,12,TRUE,,"5,8,10",6,0,2

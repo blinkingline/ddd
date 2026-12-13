@@ -1138,7 +1138,7 @@ function renderSVGMap() {
 
     const hs = sp.type === 'start' ? 28 : 28;
     // Opaque backing circle masks edges that pass behind this node
-    svg += `<circle cx="${n.x}" cy="${n.y}" r="${hs+2}" fill="#1a1a1a" stroke="none"/>`;
+    svg += `<circle cx="${n.x}" cy="${n.y}" r="${hs+2}" fill="#fbf6e9" stroke="none"/>`;
     // data-spaceid always present so hover can find it; data-visitspace makes it clickable
     const clickAttr = highlighted || state.phase === 'torch' ? ` data-visitspace="${id}"` : '';
     svg += `<circle cx="${n.x}" cy="${n.y}" r="${hs}" class="${cls}" data-spaceid="${id}"${clickAttr}/>`;

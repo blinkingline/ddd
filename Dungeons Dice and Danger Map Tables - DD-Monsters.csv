@@ -1,0 +1,10 @@
+id,name,hp,boss,black_numbers,white_numbers,reward_first_gems,reward_subsequent_gems,death_penalty_life
+MONSTER-1,Velo Cam,3,FALSE,8,,2,1,0
+MONSTER-2,Velo Sam,3,FALSE,8,,2,1,0
+MONSTER-3,Velo Rici,3,FALSE,8,,2,1,0
+MONSTER-4,Orville,3,FALSE,"10,11",,2,1,0
+MONSTER-5,Wilbur,3,FALSE,"10,12",,2,1,0
+MONSTER-6,Mighty Meg,4,FALSE,"7,9",4,2,1,0
+MONSTER-7,Tri Tip Tony,4,FALSE,"3,6",7,2,1,0
+MONSTER-8,Hank the Tank,4,FALSE,"4,5",8,2,1,0
+MONSTER-9,King Rex,12,TRUE,,"5,6,910",6,0,2
