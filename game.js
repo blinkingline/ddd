@@ -1239,6 +1239,7 @@ function renderVictory() {
         <p style="color:#f1c40f;font-style:italic">${scoreRating(score)}</p>
         <div style="margin:16px 0;color:#aaa">Gems: ${state.gems} (${state.gems*3} VP) | Gold: ${state.gold} (${state.gold*2} VP)</div>
         <button data-action="quit">Play Again</button>
+        <p><a href="https://games.geeb.us" style="color:inherit">&larr; Back to Games Hub</a></p>
       </div>
     </div>
   </div>`;
@@ -1253,6 +1254,7 @@ function renderGameOver() {
         <p style="font-size:1.1em;margin:12px 0">You fell with <b>${score} VP</b> earned.</p>
         <p style="color:#e74c3c;font-style:italic">${scoreRating(score)}</p>
         <button data-action="quit">Try Again</button>
+        <p><a href="https://games.geeb.us" style="color:inherit">&larr; Back to Games Hub</a></p>
       </div>
     </div>
   </div>`;
